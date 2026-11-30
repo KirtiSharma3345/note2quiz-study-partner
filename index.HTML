@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Note2Quiz Study Partner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Note2Quiz</h1>
+  <p class="sub">Paste your notes. Get a quiz in one click.</p>
+
+  <section id="input-view">
+    <textarea id="notes" rows="10" placeholder="Paste your study notes here, one fact per sentence.&#10;Example: Photosynthesis is the process plants use to make food from sunlight."></textarea>
+    <button id="make">Make quiz</button>
+    <p id="error" class="error" hidden></p>
+  </section>
+
+  <section id="quiz-view" hidden>
+    <p id="progress"></p>
+    <p id="question" class="question"></p>
+    <input id="answer" type="text" placeholder="Type the missing word" autocomplete="off">
+    <div class="row">
+      <button id="check">Check answer</button>
+      <button id="next" class="secondary" hidden>Next</button>
+    </div>
+    <p id="feedback"></p>
+  </section>
+
+  <section id="result-view" hidden>
+    <p id="score" class="question"></p>
+    <button id="again">Try again</button>
+    <button id="edit" class="secondary">Edit notes</button>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
